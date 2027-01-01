@@ -1,0 +1,6 @@
+{
+  "name": "Arcade Hub",
+  "description": "A modern dark-mode personal web game portal with instant search, playable theater mode, local play tracking, and a dev manifest generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
